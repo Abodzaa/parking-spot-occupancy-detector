@@ -186,10 +186,3 @@ Press **Q** to exit.
 
 ---
 
-## 👨‍💻 Author
-
-**Mohamed Essam**
-
-Computer Science & Artificial Intelligence Student
-
-Interested in Computer Vision, Machine Learning, and Data Science.
